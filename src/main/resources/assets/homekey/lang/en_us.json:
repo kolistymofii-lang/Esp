@@ -1,4 +1,16 @@
 {
-  "key.homekey.home": "Send /home",
-  "category.homekey": "Home Key"
+  "schemaVersion": 1,
+  "id": "homekey",
+  "version": "1.0.0",
+  "name": "Home Key",
+  "description": "Press Y to send /home",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.homekey.HomeKeyClient"]
+  },
+  "depends": {
+    "fabricloader": "*",
+    "fabric-api": "*",
+    "minecraft": "*"
+  }
 }
